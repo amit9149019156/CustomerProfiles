@@ -1,0 +1,31 @@
+customer_id,company_name,segment,region,account_manager,annual_contract_value,overdue_invoices_12m
+C-2001,Northwind Logistics,enterprise,NA,Dana Whitfield,780000,0
+C-2002,Blue Harbor Foods,midmarket,EMEA,Marco Ruiz,512000,0
+C-2003,Cedar & Pine Retail,smb,NA,Priya Nair,500000,0
+C-2004,Atlas Manufacturing,enterprise,APAC,Kenji Sato,500000,1
+C-2005,Meridian Health Group,nonprofit,NA,Dana Whitfield,640000,0
+C-2006,Solstice Energy,enterprise,EMEA,Marco Ruiz,249999,0
+C-2007,Harborview Clinics,nonprofit,NA,Priya Nair,250000,2
+C-2008,Vertex Analytics,midmarket,APAC,Kenji Sato,250000,3
+C-2009,Lantern Media,smb,LATAM,Sofia Alvarez,100000,0
+C-2010,Ironclad Security,enterprise,NA,Dana Whitfield,99999,0
+C-2011,Greenfield Schools,nonprofit,EMEA,Marco Ruiz,150000,5
+C-2012,Pinecrest Hospitality,midmarket,NA,Priya Nair,300000,0
+C-2013,Quarry Works,smb,APAC,Kenji Sato,120000,6
+C-2014,Redwood Legal,enterprise,NA,Sofia Alvarez,450000,0
+C-2015,City Transit Authority,government,EMEA,Marco Ruiz,900000,0
+C-2016,Aero Components,midmarket,APAC,Kenji Sato,275000,2
+C-2017,Bright Path Charity,nonprofit,LATAM,Sofia Alvarez,90000,0
+C-2018,Summit Outfitters,smb,NA,Priya Nair,105000,1
+C-2019,Delta Freight,enterprise,EMEA,Marco Ruiz,1200000,4
+C-2020,Orbit Software,midmarket,NA,Dana Whitfield,330000,1
+C-2021,Harbor Dental,smb,APAC,Kenji Sato,60000,0
+C-2022,National Water Board,government,NA,Priya Nair,410000,0
+C-2023,Eco Packaging,smb,EMEA,Marco Ruiz,100000,1
+C-2024,Trailhead Sports,midmarket,LATAM,Sofia Alvarez,210000,0
+C-2025,Unity Foundation,nonprofit,NA,Dana Whitfield,500000,0
+C-2026,Copperline Builders,enterprise,APAC,Kenji Sato,500001,0
+C-2027,Lumen Optical,smb,NA,Priya Nair,250000,1
+C-2028,Stonebridge Insurance,enterprise,EMEA,Marco Ruiz,500000,2
+C-2029,Westgate Museums,nonprofit,APAC,Kenji Sato,130000,0
+C-2030,Fircrest Farms,smb,LATAM,Sofia Alvarez,45000,2
